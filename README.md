@@ -45,3 +45,12 @@ The raw flat table was decomposed into a **5-table Star Schema** to eliminate da
 * `Central Superstore Sales & Profitability Analysis.pdf` — Full executive report containing KPIs, insights, recommendations, and schema documentation.
 * `Star Schema.png` — Entity-Relationship diagram exported from SQL Server Management Studio (SSMS).
 * `Central_Superstore.xlsx` — Raw source dataset.
+
+---
+
+## 👨‍💻 Author
+
+**Amr Abdel Majeed Abdullah Ramadan**  
+*Data Analyst & Computer Systems Engineering Student*  
+ 
+* **LinkedIn:** [amr-abdel-majeed-ramadan](https://www.linkedin.com/in/amr-abdel-majeed-ramadan)
